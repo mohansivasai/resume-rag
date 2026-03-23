@@ -1,0 +1,29 @@
+# LangChain core
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+langchain-text-splitters>=0.2.0
+
+# NVIDIA integration
+langchain-nvidia-ai-endpoints>=0.2.0
+
+# HuggingFace embeddings (updated package name)
+langchain-huggingface>=0.0.3
+sentence-transformers>=2.2.2
+transformers>=4.35.0
+torch>=2.1.0
+
+# Vectorstore (updated package name)
+langchain-chroma>=0.1.0
+chromadb>=0.5.0
+
+# Document loaders
+pypdf>=3.0.0
+
+# Env vars
+python-dotenv>=1.0.0
+
+# FastAPI & Async
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.0.0
